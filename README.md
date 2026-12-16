@@ -18,6 +18,7 @@ A public knowledge base of hands-on articles distilled from real engagements —
 | Article | Summary |
 | --- | --- |
 | [Salesforce ↔ Microsoft Cowork via federated MCP connector](articles/sfdc-cowork-mcp-connector/) | Connect a Salesforce org to Microsoft Cowork through a hosted MCP server and a Microsoft 365 federated connector, from OAuth setup to a working read-only pilot. |
+| [Send Agent 365 agent traces to Application Insights](articles/agent-activity-sync/) | Use Agent activity sync to stream prompts, responses, tool calls and token counts from Agent 365 agents into your own Application Insights, including the five blockers that most often stop the setup. |
 
 ## Contributing
 
